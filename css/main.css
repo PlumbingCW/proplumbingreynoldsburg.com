@@ -338,3 +338,6 @@ main h2 + p,main h2 + .tbl,main h2 + .urgent-card{margin-top:0}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 main p,main li,main a,.site-footer a,.site-footer address{overflow-wrap:anywhere}
+.areas.n4,.areas.nbhd{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.areas.nbhd{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.areas.nbhd{grid-template-columns:1fr}}
